@@ -1,0 +1,6 @@
+python3 -m venv venv # 가상환경 생성
+source .venv/bin/activate # 가상환경 실행
+pip install reflex # reflex 설치
+sudo apt install unzip # unzip이 없을 경우
+reflex init # reflex 초기화
+reflex run # reflex 실행 # backend 는 8000 포트, front는 3000 포트 (기본)
